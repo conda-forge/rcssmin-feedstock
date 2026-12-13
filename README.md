@@ -20,7 +20,6 @@ RCSSmin does syntactical compression only (removing spaces, comments and possibl
 provide semantic compression (like removing empty blocks, collapsing redundant properties etc). It does,
 however, support various CSS hacks (by keeping them working as intended).
 
-
 Current build status
 ====================
 
